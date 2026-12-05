@@ -1,5 +1,7 @@
 # DealerFlow
 
+[Read in English](README.en.md)
+
 Universal Dealership Management System। প্রথম মডিউল FMCG। প্রথম ক্লায়েন্টের কাজের ধরন ধরে দুই গুদাম, পাঁচ এসআর, তিন অফিস/গুদাম পিসি এবং দৈনিক অন্তত ২০০ চালানের জন্য ডেস্কটপ অ্যাপ তৈরি করা হয়েছে।
 
 ## ডেমো

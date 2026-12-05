@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+.verification/
+backups/
+local-settings/
+*.dump
+*.backup
+/*-management-dashboard.pdf
+demo-output/*
+!demo-output/DealerFlow-Opening-Demo.xlsx

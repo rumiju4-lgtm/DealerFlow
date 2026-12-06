@@ -8,6 +8,8 @@ Universal Dealership Management System। প্রথম মডিউল FMCG�
 
 [ইংরেজি ভয়েস ও বাংলা ক্যাপশনসহ ১ মিনিট ৫৮ সেকেন্ডের ভিডিও](DemoMedia/Video/DealerFlow-Demo-Voice-118s.mp4) · [স্ক্রিনশট](DemoMedia/Screenshots/VoiceDemo) · [প্রারম্ভিক Excel নমুনা](demo-output/DealerFlow-Opening-Demo.xlsx)
 
+[ফিডব্যাক ভিডিও](DemoMedia/Feedback/WIN_20261206_19_48_49_Pro.mp4)
+
 ## Windows-এ চালু করুন
 
 ১. PostgreSQL সার্ভার চালু রাখুন। প্রজেক্টের Python এনভায়রনমেন্ট তৈরি থাকলে **Start-DealerFlow.cmd** চালান।

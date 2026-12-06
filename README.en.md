@@ -8,6 +8,8 @@ DealerFlow is a desktop dealership management system. Its first module serves FM
 
 [1 minute 58 second video with English narration and Bengali captions](DemoMedia/Video/DealerFlow-Demo-Voice-118s.mp4) · [Screenshots](DemoMedia/Screenshots/VoiceDemo) · [Sample Excel opening workbook](demo-output/DealerFlow-Opening-Demo.xlsx)
 
+[Feedback video](DemoMedia/Feedback/WIN_20261206_19_48_49_Pro.mp4)
+
 ## Run on Windows
 
 1. Start the PostgreSQL server. If the project's Python environment is ready, run **Start-DealerFlow.cmd**.
